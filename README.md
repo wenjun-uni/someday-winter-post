@@ -1,6 +1,12 @@
 # SOMEDAY · 圣诞失物招领处
 
+![SOMEDAY](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/someday-winter-post/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/someday-winter-post/)** · [发布版本](https://github.com/wenjun-uni/someday-winter-post/releases)
+
 把一件想找回的小事写成冬日来信，文字和声音会决定雪花的纹路。可以拖动旋转雪花，换一种颜色，或在拆信后补一句回信，给原来的雪花再添一层冰枝。
+
+![SOMEDAY · 示例画面](showcase/preview.png)
 
 这个本地版保留了原项目的雪花算法、录音与壁纸生成功能。网页使用设备字体和程序绘图，打开时没有预置照片、录音或背景音乐。
 
@@ -32,3 +38,11 @@ python3 -m http.server 8080 --bind 127.0.0.1
 - `app.js` 处理写信、预览、旋转和静态文件导出。
 
 已在离线 Chrome 中验证示例、封信、拆封和下载。未使用真实麦克风测试录音，浏览器的录音格式和播放支持可能不同。
+
+## 相关项目
+
+[LOOP 08](https://github.com/wenjun-uni/loop08-sampler) · [LivePair](https://github.com/wenjun-uni/livepair) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
