@@ -8,6 +8,8 @@ Write about something you wish you could find again. Your words and optional voi
 
 ![SOMEDAY · Sample session](showcase/preview.png)
 
+[**One Thing I Miss · Growth experiment**](operations/README.md) · [Live case](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/cases/someday/)
+
 ## Make a letter
 
 Open `index.html` in a modern browser or serve the project locally with Python 3.

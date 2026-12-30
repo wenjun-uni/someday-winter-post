@@ -10,6 +10,8 @@
 
 这个本地版保留了原项目的雪花算法、录音与壁纸生成功能。网页使用设备字体和程序绘图，打开时没有预置照片、录音或背景音乐。
 
+[**One Thing I Miss · 增长实验设计**](operations/README.md) · [互动案例](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/cases/someday/)
+
 ## 安装与体验
 
 下载并解压仓库，直接打开 `index.html`。也可在仓库根目录使用 Python 3 启动本地静态服务。
