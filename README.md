@@ -2,7 +2,7 @@
 
 ![SOMEDAY](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/someday-winter-post/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/someday-winter-post/)** · [发布版本](https://github.com/wenjun-uni/someday-winter-post/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/someday-winter-post/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/someday-winter-post/)** · [发布版本](https://github.com/wenjun-uni/someday-winter-post/releases)
 
 把一件想找回的小事写成冬日来信，文字和声音会决定雪花的纹路。可以拖动旋转雪花，换一种颜色，或在拆信后补一句回信，给原来的雪花再添一层冰枝。
 

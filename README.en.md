@@ -2,7 +2,7 @@
 
 ![SOMEDAY](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/someday-winter-post/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/someday-winter-post/)** · [Releases](https://github.com/wenjun-uni/someday-winter-post/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/someday-winter-post/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/someday-winter-post/)** · [Releases](https://github.com/wenjun-uni/someday-winter-post/releases)
 
 Write about something you wish you could find again. Your words and optional voice recording shape a snowflake. A reply adds another layer to the pattern.
 
